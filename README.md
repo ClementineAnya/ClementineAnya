@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**ClementineAnya/ClementineAnya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║                    ENGINEER IN PROGRESS                      ║
+║                                                              ║
+║                 software → systems → hardware                ║
+║                                                              ║
+║                 BUILD • TEST • DEBUG • LEARN                 ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+```
 
-Here are some ideas to get you started:
+## `./about-me`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a software developer and engineering student interested in understanding how things work, from the code all the way down to the underlying system.
+
+---
+
+## `./current-status`
+
+```text
+┌──────────────────────────────────────────────────────┐
+│ SYSTEM STATUS                                        │
+├──────────────────────────────────────────────────────┤
+│ Software Development       █████████░░  Developing   │
+│ QA / Automation            ████████░░░  Developing   │
+│ Computer Science           ████████░░░  Developing   │
+│ Engineering                ██████░░░░░  Developing   │
+│ Systems                    █████░░░░░░  Exploring    │
+│ Embedded Systems           ████░░░░░░░  Exploring    │
+│ Hardware                   ███░░░░░░░░  Exploring    │
+└──────────────────────────────────────────────────────┘
+```
